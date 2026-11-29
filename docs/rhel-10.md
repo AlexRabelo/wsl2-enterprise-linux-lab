@@ -420,7 +420,6 @@ Rodar o RHEL 10.2 no WSL2 oferece velocidade e praticidade excepcionais para est
 
 - **O que o WSL2 entrega com fidelidade:** *userland* oficial do RHEL (`dnf`, `rpm`, `subscription-manager`, `systemd`, Podman, Bash e ferramentas de automação) com inicialização em segundos e baixo consumo de RAM.
 - **Onde o WSL2 não substitui uma VM ou bare-metal:** o WSL2 utiliza o **kernel Linux da Microsoft**, não o kernel oficial do RHEL. Por isso, não é o ambiente adequado para praticar **módulos de kernel**, **SELinux em modo `enforcing` completo**, **particionamento LVM/XFS em discos reais** ou **bootloader (GRUB)**.
-- **Lab complementar:** para praticar ciclo de boot completo, kernel nativo, rede e `cloud-init`, utilize o repositório irmão [lab-al2023-virtualbox](https://github.com/AlexRabelo/lab-al2023-virtualbox).
 
 ---
 
