@@ -24,7 +24,6 @@ Este é o **Lab 1 (base)** do portfólio de Alex Rabelo.
 
 ### Arquitetura da solução
 
-%%{init: {"theme": "dark", "themeVariables": { "primaryColor": "#08090c", "primaryTextColor": "#f8fafc", "primaryBorderColor": "#22d3ee", "lineColor": "#3b82f6", "secondaryColor": "#1e293b", "tertiaryColor": "#fff" }}}%%
 ```mermaid
 graph TD
     subgraph Windows_Host [Windows 10/11 Host]
